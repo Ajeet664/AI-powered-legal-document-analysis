@@ -1,0 +1,256 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;\f1\fnil\fcharset0 Menlo-Bold;\f2\fswiss\fcharset0 Helvetica;
+}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red3\green9\blue17;\red0\green0\blue0;
+}
+{\*\expandedcolortbl;;\cssrgb\c0\c1\c1;\cssrgb\c740\c3498\c8622;\cssrgb\c0\c0\c0;
+}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}.}{\leveltext\leveltemplateid1\'02\'00.;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid1}
+{\list\listtemplateid2\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\})}{\leveltext\leveltemplateid101\'02\'00);}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid2}
+{\list\listtemplateid3\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid201\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid3}
+{\list\listtemplateid4\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid301\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{circle\}}{\leveltext\leveltemplateid302\'01\uc0\u9702 ;}{\levelnumbers;}\fi-360\li1440\lin1440 }{\listname ;}\listid4}
+{\list\listtemplateid5\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid401\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid5}
+{\list\listtemplateid6\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat7\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid501\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{circle\}}{\leveltext\leveltemplateid502\'01\uc0\u9702 ;}{\levelnumbers;}\fi-360\li1440\lin1440 }{\listname ;}\listid6}
+{\list\listtemplateid7\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid601\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid7}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}{\listoverride\listid3\listoverridecount0\ls3}{\listoverride\listid4\listoverridecount0\ls4}{\listoverride\listid5\listoverridecount0\ls5}{\listoverride\listid6\listoverridecount0\ls6}{\listoverride\listid7\listoverridecount0\ls7}}
+\paperw11900\paperh16840\margl1440\margr1440\vieww37320\viewh19620\viewkind0
+\deftab720
+\pard\tx720\pardeftab720\sa120\partightenfactor0
+
+\f0\fs50 \cf2 \expnd0\expndtw0\kerning0
+\
+How Does Chunking Work\'85\
+\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa120\partightenfactor0
+\ls1\ilvl0
+\fs44 \cf2 \kerning1\expnd0\expndtw0 {\listtext	1.	}\expnd0\expndtw0\kerning0
+Semantic Document Segmentation \'97 Split at meaningful boundaries (headings, clauses, paragraphs) with priority ordering\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 {\listtext	2.	}\expnd0\expndtw0\kerning0
+Context Management Across Chunks \'97 Maintain document-level summary, defined terms, and party names across chunk boundaries\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 {\listtext	3.	}\expnd0\expndtw0\kerning0
+Chunk-by-Chunk Agent Invocation \'97 Sequential processing with 60s timeout, exponential backoff retries, and graceful failure handling\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 {\listtext	4.	}\expnd0\expndtw0\kerning0
+Analysis Synthesis \'97 Combine chunk results into a deduplicated comprehensive report via a final Bedrock Agent call\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 {\listtext	5.	}\expnd0\expndtw0\kerning0
+Configurable Chunk Parameters \'97 Tunable max/min chunk size, context window, and overlap with validation\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 {\listtext	6.	}\expnd0\expndtw0\kerning0
+Small Document Pass-Through \'97 Documents under 10K chars skip chunking entirely for fast processing\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 {\listtext	7.	}\expnd0\expndtw0\kerning0
+Progress Feedback and Transparency \'97 Real-time progress bar, elapsed time, and failure notifications\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 {\listtext	8.	}\expnd0\expndtw0\kerning0
+File Size Limit Increase \'97 Upload limit raised from 5MB to 25MB
+\fs50 \
+\pard\tx720\pardeftab720\sa120\partightenfactor0
+\cf2 \
+The implementation plan breaks down into 10 groups with 28 sub-tasks following this order:\
+\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa120\partightenfactor0
+\ls2\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	1)	}\expnd0\expndtw0\kerning0
+Config & Models \'97 Data classes, ChunkConfig with validation\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	2)	}\expnd0\expndtw0\kerning0
+Chunking_Engine \'97 Boundary detection, splitting, merging, overlap\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	3)	}\expnd0\expndtw0\kerning0
+Checkpoint \'97 Verify chunking tests pass\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	4)	}\expnd0\expndtw0\kerning0
+Context_Manager \'97 Summary generation, context window building, compression\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	5)	}\expnd0\expndtw0\kerning0
+Synthesis_Engine \'97 Deduplication, report assembly via agent call\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	6)	}\expnd0\expndtw0\kerning0
+Checkpoint \'97 Verify context/synthesis tests pass\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	7)	}\expnd0\expndtw0\kerning0
+Document_Processor \'97 Routing, retry logic, progress, file size validation\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	8)	}\expnd0\expndtw0\kerning0
+Checkpoint \'97 Verify processor tests pass\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	9)	}\expnd0\expndtw0\kerning0
+Streamlit UI Integration \'97 Sidebar controls, progress bar, report display, 25MB limit\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	10)	}\expnd0\expndtw0\kerning0
+Final Checkpoint \'97 End-to-end validation\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	11)	}\expnd0\expndtw0\kerning0
+Each module has corresponding property-based tests using Hypothesis, and the task dependency graph enables parallel execution where possible.\
+\pard\tx720\pardeftab720\sa120\partightenfactor0
+\cf2 \
+\
+To add HTTPS later (when you have a domain):\
+\
+Create an ACM certificate for your domain (e.g., app.Ajeet.llc)\
+Point your domain's CNAME to legal-doc-alb-552949067.eu-central-1.elb.amazonaws.com\
+Add an HTTPS listener: aws elbv2 create-listener --load-balancer-arn <ALB_ARN> --protocol HTTPS --port 443 --certificates CertificateArn=<ACM_CERT_ARN> --default-actions Type=forward,TargetGroupArn=<TG_ARN>\
+Redirect HTTP\uc0\u8594 HTTPS on the port 80 listener\
+\
+\
+\pard\pardeftab720\sa280\partightenfactor0
+
+\f1\b \cf2 Benefits of Multi-Agent Collaboration
+\f0\b0 :\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa120\partightenfactor0
+\ls3\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Quick setup: Create, deploy, and manage agents working together in minutes without complex coding\
+\ls3\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Composability: Integrate existing agents within a larger agent system\
+\ls3\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Efficient inter-agent communication: Consistent interface supporting parallel communication\
+\ls3\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Optimized collaboration modes: Choose between supervisor mode and supervisor with routing mode\
+\ls3\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Integrated trace and debug console: Visualize and analyze interactions between agents\
+\pard\pardeftab720\sa280\partightenfactor0
+\cf2 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \'a0
+\f1\b Note:
+\f0\b0 \'a0In internal benchmark testing, multi-agent collaboration has shown marked improvements compared to single-agent systems for handling complex, multi-step tasks.\
+\
+\pard\pardeftab720\sa280\partightenfactor0
+\cf2 The\'a0
+\f1\b Key Components
+\f0\b0 \'a0of this architecture include:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa280\partightenfactor0
+\ls4\ilvl0
+\f1\b \cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Supervisor Agent
+\f0\b0 :\
+\pard\tx940\tx1440\pardeftab720\li1440\fi-1440\sa120\partightenfactor0
+\ls4\ilvl1\cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u9702 	}\expnd0\expndtw0\kerning0
+Receives and processes customer input\
+\ls4\ilvl1\kerning1\expnd0\expndtw0 {\listtext	\uc0\u9702 	}\expnd0\expndtw0\kerning0
+Orchestrates workflows across specialized agents\
+\ls4\ilvl1\kerning1\expnd0\expndtw0 {\listtext	\uc0\u9702 	}\expnd0\expndtw0\kerning0
+Ensures governance of agent interactions\
+\ls4\ilvl1\kerning1\expnd0\expndtw0 {\listtext	\uc0\u9702 	}\expnd0\expndtw0\kerning0
+Routes tasks to appropriate specialized agents\
+\ls4\ilvl1\kerning1\expnd0\expndtw0 {\listtext	\uc0\u9702 	}\expnd0\expndtw0\kerning0
+Synthesizes responses into coherent answers\
+\ls4\ilvl1\kerning1\expnd0\expndtw0 {\listtext	\uc0\u9702 	}\expnd0\expndtw0\kerning0
+Breaks down complex problems into manageable tasks\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa280\partightenfactor0
+\ls4\ilvl0
+\f1\b \cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Specialized Agents
+\f0\b0 :\
+\pard\tx940\tx1440\pardeftab720\li1440\fi-1440\sa120\partightenfactor0
+\ls4\ilvl1\cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u9702 	}\expnd0\expndtw0\kerning0
+Work within their domains of expertise\
+\ls4\ilvl1\kerning1\expnd0\expndtw0 {\listtext	\uc0\u9702 	}\expnd0\expndtw0\kerning0
+Process specific aspects of customer requests\
+\ls4\ilvl1\kerning1\expnd0\expndtw0 {\listtext	\uc0\u9702 	}\expnd0\expndtw0\kerning0
+Utilize specialized tools and knowledge bases\
+\ls4\ilvl1\kerning1\expnd0\expndtw0 {\listtext	\uc0\u9702 	}\expnd0\expndtw0\kerning0
+Return focused responses to the supervisor\
+\pard\pardeftab720\sa280\partightenfactor0
+\cf2 The implementation process for creating a multi-agent collaboration system involves the following steps:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa280\partightenfactor0
+\ls5\ilvl0
+\f1\b \cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Create and deploy specialized collaborator agents
+\f0\b0 , each configured to implement a specific task.\
+\ls5\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Create a supervisor agent
+\f0\b0 \'a0or assign an existing agent the role of supervisor.\
+\ls5\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Associate the alias versions
+\f0\b0 \'a0of the collaborator agents with the supervisor agent.\
+\ls5\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Prepare and test
+\f0\b0 \'a0your multi-agent collaboration team.\
+\ls5\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Deploy and invoke
+\f0\b0 \'a0the supervisor agent.\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa280\partightenfactor0
+\cf2 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa120\partightenfactor0
+\ls6\ilvl0\cf2 \kerning1\expnd0\expndtw0 		R\expnd0\expndtw0\kerning0
+eview the multi-agent architecture components that you need to build in this project :\
+\
+\pard\tx940\tx1440\pardeftab720\li1440\fi-1440\sa120\partightenfactor0
+\ls6\ilvl1
+\f1\b \cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u9702 	}\expnd0\expndtw0\kerning0
+Intent Classification Agent
+\f0\b0 \'a0- Analyzes and categorizes incoming requests.\
+\ls6\ilvl1
+\f1\b \kerning1\expnd0\expndtw0 {\listtext	\uc0\u9702 	}\expnd0\expndtw0\kerning0
+Tech Specialist Agent
+\f0\b0 \'a0- Handles technical support inquiries.\
+\ls6\ilvl1
+\f1\b \kerning1\expnd0\expndtw0 {\listtext	\uc0\u9702 	}\expnd0\expndtw0\kerning0
+Policy Specialist Agent
+\f0\b0 \'a0- Manages billing and policy-related questions.\
+\ls6\ilvl1
+\f1\b \kerning1\expnd0\expndtw0 {\listtext	\uc0\u9702 	}\expnd0\expndtw0\kerning0
+Supervisor Agent
+\f0\b0 \'a0- Orchestrates communication between specialized agents.\
+\pard\tx940\tx1440\pardeftab720\li1440\fi-1440\sa120\partightenfactor0
+\cf2 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \'a0
+\f1\b Note:
+\f0\b0 \'a0Understand the orchestration flow: Customer request \uc0\u8594  Intent Classification \u8594  Appropriate Specialist Agent \u8594  Supervisor Agent \u8594  Final Response.\
+\
+\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa120\partightenfactor0
+\ls7\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Deploying the multi agent collaboration architecture.\
+\ls7\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Creating and configuring specialized agents with distinct roles and capabilities.\
+\ls7\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Configuring communication between agents.\
+\ls7\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Testing the multi-agent collaboration system for complex scenarios.\
+\pard\tx720\pardeftab720\sa120\partightenfactor0
+\cf2 \
+\pard\pardeftab720\partightenfactor0
+
+\f2\fs34\fsmilli17400 \cf4 For production applications, implement document chunking with semantic segmentation and context management to process larger documents efficiently while maintaining context across the entire document.
+\f0\fs56 \
+\pard\tx720\pardeftab720\sa120\partightenfactor0
+
+\fs50 \cf2 \
+Use case : https://www.tamimi.com/client-services/sectors/\
+\pard\tx720\pardeftab720\sa120\partightenfactor0
+\cf2 \
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+}
